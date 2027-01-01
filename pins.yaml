@@ -10,10 +10,10 @@
 pins:
   - name: homebrew
     renovate: github-releases Homebrew/brew
-    version: 7.0.22
+    version: 7.0.23
     url: https://github.com/Homebrew/brew/archive/refs/tags/${version}.tar.gz
     verify: download
     digest:
-      version: 7.0.22
-      source: 895a4439ca2bf7d8b0c3b8c6b2f9fdd4ac9424e2c881d36183591b5f3f6125cb
-      sha256: 61e380c62ee55be46d253cec47ea0e1df2d8c5bda0eabde7feb24aaae6404689
+      version: 7.0.23
+      source: a342f222a7d90b03cefb694a4734541dca3c9b69f088c2d4b6003bb31875f841
+      sha256: d9e8570568c8aa463987ca681621d8a8b7f3b403e9b7bd779406b6656e69d918
