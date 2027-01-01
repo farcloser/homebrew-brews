@@ -14,6 +14,6 @@ pins:
     url: https://github.com/Homebrew/brew/archive/refs/tags/${version}.tar.gz
     verify: download
     digest:
-      version: 7.0.23
-      source: a342f222a7d90b03cefb694a4734541dca3c9b69f088c2d4b6003bb31875f841
-      sha256: d9e8570568c8aa463987ca681621d8a8b7f3b403e9b7bd779406b6656e69d918
+      version: 7.0.24
+      source: 3aadbb8ee9c669f6a161abf50308914101a98c38000a6a740c3da6facc9aaa96
+      sha256: 353a7c4a3287e012cb70b75b1d4b26f149c96d9226ccf239209d11f4324a60bc
